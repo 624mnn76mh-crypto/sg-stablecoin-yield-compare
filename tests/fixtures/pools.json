@@ -1,0 +1,115 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "chain": "Ethereum",
+      "project": "sky-lending",
+      "symbol": "SUSDS",
+      "tvlUsd": 2518760214,
+      "apy": 3.8,
+      "apyBase": 3.8,
+      "apyReward": 0,
+      "pool": "d8c4eff5-c8a9-46fc-a888-057c4c668e72",
+      "poolMeta": null
+    },
+    {
+      "chain": "Ethereum",
+      "project": "ethena-usde",
+      "symbol": "SUSDE",
+      "tvlUsd": 991977208,
+      "apy": 5.23829,
+      "apyBase": 5.23829,
+      "apyReward": 0,
+      "pool": "66985a81-9c51-46ca-9977-42b4fe7bc6df",
+      "poolMeta": "7 days unstaking"
+    },
+    {
+      "chain": "Ethereum",
+      "project": "aave-v3",
+      "symbol": "USDC",
+      "tvlUsd": 803375276,
+      "apy": 2.89176,
+      "apyBase": 2.89176,
+      "apyReward": 0,
+      "pool": "aa70268e-4b52-42bf-a116-608b370f9501",
+      "poolMeta": null
+    },
+    {
+      "chain": "Ethereum",
+      "project": "aave-v3",
+      "symbol": "USDC",
+      "tvlUsd": 50758524,
+      "apy": 2.89176,
+      "apyBase": 2.89176,
+      "apyReward": 0,
+      "pool": "6f00d46b-8735-49ae-9ced-2a0fccc56ad0",
+      "poolMeta": "Umbrella"
+    },
+    {
+      "chain": "Base",
+      "project": "aave-v3",
+      "symbol": "USDC",
+      "tvlUsd": 30652660,
+      "apy": 3.28191,
+      "apyBase": 3.28191,
+      "apyReward": 0,
+      "pool": "7e0661bf-8cf3-45e6-9424-31916d4c7b84",
+      "poolMeta": null
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "aave-v3",
+      "symbol": "USDC",
+      "tvlUsd": 14063531,
+      "apy": 3.58099,
+      "apyBase": 3.58099,
+      "apyReward": 0,
+      "pool": "d9fa8e14-0447-4207-9ae8-7810199dfa1f",
+      "poolMeta": null
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "aave-v3",
+      "symbol": "USDC",
+      "tvlUsd": 233181,
+      "apy": 1.61828,
+      "apyBase": 1.61828,
+      "apyReward": 0,
+      "pool": "7aab7b0f-01c1-4467-bc0d-77826d870f19",
+      "poolMeta": null
+    },
+    {
+      "chain": "Base",
+      "project": "aave-v3",
+      "symbol": "SYRUPUSDC",
+      "tvlUsd": 56478,
+      "apy": 0,
+      "apyBase": 0,
+      "apyReward": 0,
+      "pool": "974b8732-2dce-4a46-8204-7f9e6b7efb71",
+      "poolMeta": null
+    },
+    {
+      "chain": "Ethereum",
+      "project": "aave-v3",
+      "symbol": "USDC",
+      "tvlUsd": 483391,
+      "apy": 4.09435,
+      "apyBase": 4.09435,
+      "apyReward": 0,
+      "pool": "effcb4a4-4dcb-45e5-935d-f15542c13e6b",
+      "poolMeta": "Prime Instance"
+    },
+    {
+      "chain": "Arbitrum",
+      "project": "sky-lending",
+      "symbol": "SUSDS",
+      "tvlUsd": 477448110,
+      "apy": 3.8,
+      "apyBase": 3.8,
+      "apyReward": 0,
+      "pool": "3637ce7b-529b-49c1-964c-710a50b2939c",
+      "poolMeta": null
+    }
+  ]
+}
