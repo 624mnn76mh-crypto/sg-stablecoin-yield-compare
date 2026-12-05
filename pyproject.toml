@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sg-stablecoin-yield-compare"
+version = "0.1.0"
+description = "CLI that ranks live stablecoin yields (Aave, Sky, Ethena) and optional CeFi rates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Wong Xing Shun" }]
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+sg-yield = "yield_compare.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["yield_compare*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

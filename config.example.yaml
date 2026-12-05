@@ -1,0 +1,12 @@
+# Example config for sg-yield.
+# Copy to config.yaml and pass --config config.yaml
+# CeFi rates are user-supplied and can go stale — confirm them before relying on the table.
+
+principal: 10000
+
+cefi:
+  - name: Coinbase USDC Rewards
+    venue: Coinbase
+    asset: USDC
+    apy: 3.75
+    note: "Variable program rate. Confirm in the Coinbase app. Custodial / platform risk."
